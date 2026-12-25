@@ -1,0 +1,17 @@
+{
+  "friendly_name": "Audiobookshelf",
+  "image": "ghcr.io/advplyr/audiobookshelf:3.0.1",
+  "category": "media",
+  "icon": "IconBook",
+  "ports": [
+    { "container": 80, "host": 8600 }
+  ],
+  "volumes": [
+    { "host_path": "/opt/project-nomad/storage/audiobookshelf/config", "container_path": "/config" },
+    { "host_path": "/opt/project-nomad/storage/audiobookshelf/metadata", "container_path": "/metadata" },
+    { "host_path": "/opt/project-nomad/storage/media/Audiobooks", "container_path": "/audiobooks" },
+    { "host_path": "/opt/project-nomad/storage/media/Podcasts", "container_path": "/podcasts" }
+  ],
+  "memory_mb": 1024,
+  "cpus": 1
+}
